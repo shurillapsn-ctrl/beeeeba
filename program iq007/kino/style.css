@@ -1,0 +1,589 @@
+/* Основные стили */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 1279px;
+    height: 1911px;
+    background-color: #000000;
+    color: #0DFF00;
+    font-family: 'Press Start 2P', cursive;
+    position: relative;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+.container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+/* Навигационное меню */
+.navigation {
+    position: absolute;
+    width: 808px;
+    height: 120px;
+    left: 30px;
+    top: 29px;
+    right: 455px;
+    bottom: 1735px;
+    color: rgba(76, 255, 0, 1);
+    font-family: 'Press Start 2P', cursive;
+    font-style: normal;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: 0px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.nav-item {
+    color: rgba(76, 255, 0, 1);
+    text-decoration: none;
+    padding: 5px 0;
+    transition: all 0.3s;
+}
+
+.nav-item:hover {
+    color: #FFFFFF;
+    background-color: rgba(13, 255, 0, 0.2);
+    padding-left: 10px;
+}
+
+.nav-item.active {
+    color: #FFFFFF;
+    background-color: rgba(13, 255, 0, 0.3);
+    padding-left: 10px;
+}
+
+/* Картинка осла */
+.donkey-image {
+    position: absolute;
+    width: 316px;
+    height: 308px;
+    left: 823px;
+    right: 139px;
+    bottom: 1603px;
+}
+
+.donkey-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Название компании */
+.company-title {
+    position: absolute;
+    width: 395px;
+    height: 104px;
+    left: 423px;
+    top: 340px;
+}
+
+.company-title h1 {
+    color: rgba(13, 255, 0, 1);
+    font-family: 'Press Start 2P', cursive;
+    font-style: normal;
+    font-size: 36px;
+    font-weight: 400;
+    line-height: 36px;
+    letter-spacing: 0px;
+    text-align: left;
+    margin: 0;
+}
+
+/* Блок "Почему мы" */
+.why-us {
+    position: absolute;
+    width: 878px;
+    height: 303px;
+    left: 22px;
+    top: 457px;
+    color: rgba(13, 255, 0, 1);
+    font-family: 'Press Start 2P', cursive;
+    font-style: normal;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: 0px;
+    text-align: left;
+}
+
+.why-us h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.why-us ul {
+    list-style-type: none;
+    margin-left: 20px;
+}
+
+.why-us li {
+    margin-bottom: 10px;
+    position: relative;
+    padding-left: 20px;
+}
+
+.why-us li:before {
+    content: ">";
+    position: absolute;
+    left: 0;
+    color: rgba(13, 255, 0, 1);
+}
+
+/* Разделительная полоса */
+.separator {
+    position: absolute;
+    width: 1200px;
+    height: 2px;
+    background-color: rgba(13, 255, 0, 0.5);
+    left: 40px;
+    top: 850px;
+}
+
+/* Контакты */
+.contacts {
+    position: absolute;
+    width: 881px;
+    height: 783px;
+    right: 362px;
+    top: 920px;
+    color: rgba(13, 255, 0, 1);
+    font-family: 'Inter', sans-serif;
+    font-style: normal;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 29px;
+    letter-spacing: 0px;
+    text-align: left;
+}
+
+.contacts h2 {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+
+.contacts h3 {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 20px;
+    margin: 25px 0 15px 0;
+    color: rgba(76, 255, 0, 1);
+}
+
+.contacts ul {
+    list-style-type: none;
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+.contacts li {
+    margin-bottom: 10px;
+    position: relative;
+    padding-left: 20px;
+}
+
+.contacts li:before {
+    content: "·";
+    position: absolute;
+    left: 0;
+    color: rgba(13, 255, 0, 1);
+}
+
+/* Стили для страниц "О компании" и "Проекты" */
+.page-content {
+    position: absolute;
+    width: 1200px;
+    left: 40px;
+    top: 150px;
+    padding: 20px;
+}
+
+.page-content h1 {
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: rgba(13, 255, 0, 1);
+}
+
+.content-block {
+    margin-bottom: 50px;
+    font-family: 'Inter', sans-serif;
+    font-size: 24px;
+    line-height: 29px;
+}
+
+.content-block h2 {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: rgba(76, 255, 0, 1);
+}
+
+.content-block ul {
+    list-style-type: none;
+    margin-left: 30px;
+}
+
+.content-block li {
+    margin-bottom: 15px;
+    position: relative;
+    padding-left: 25px;
+}
+
+.content-block li:before {
+    content: ">";
+    position: absolute;
+    left: 0;
+    color: rgba(13, 255, 0, 1);
+}
+
+/* Сетка проектов */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.project {
+    background-color: rgba(13, 255, 0, 0.1);
+    border: 1px solid rgba(13, 255, 0, 0.3);
+    padding: 20px;
+    font-family: 'Inter', sans-serif;
+}
+
+.project h3 {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: rgba(76, 255, 0, 1);
+}
+
+.project p {
+    font-size: 18px;
+    line-height: 24px;
+}
+
+/* Общие стили для всех страниц */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Press Start 2P', cursive;
+    color: rgba(13, 255, 0, 1);
+}
+
+p, li, span, div {
+    color: #0DFF00;
+}
+
+
+
+/* Навигация для страницы people (смещена на 30px вниз) */
+.people-nav {
+    position: absolute;
+    width: 808px;
+    height: 120px;
+    left: 30px;
+    top: 59px !important; /* 29px + 30px */
+    right: 441px;
+    bottom: 1732px;
+    color: rgba(76, 255, 0, 1);
+    font-family: 'Press Start 2P', cursive;
+    font-style: normal;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: 0px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Заголовок "Наши люди" - ПОДНИМАЕМ ЕГО НИЖЕ */
+.people-title {
+    position: absolute;
+    width: 432px;
+    height: 48px;
+    left: 32px;
+    top: 270px; /* Было 90px, стало 190px (90 + 100) */
+    right: 808px;
+    bottom: 1704px; /* Обновляем bottom */
+}
+
+.people-title h1 {
+    color: rgba(13, 255, 0, 1);
+    font-family: 'Press Start 2P', cursive;
+    font-style: normal;
+    font-size: 48px;
+    font-weight: 400;
+    line-height: 48px;
+    letter-spacing: 0px;
+    text-align: left;
+    margin: 0;
+    padding: 0;
+}
+
+/* Блок с контентом - ТОЖЕ СДВИГАЕМ ВНИЗ */
+.people-content {
+    position: absolute;
+    width: 1207px;
+    height: 1731px;
+    left: 65px;
+    top: 400px; /* Было 211px, стало 311px (211 + 100) */
+    color: rgba(13, 255, 0, 1);
+    font-family: 'Press Start 2P', cursive;
+    font-style: normal;
+    font-size: 36px;
+    font-weight: 400;
+    line-height: 36px;
+    letter-spacing: 0px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+    overflow-y: auto;
+    max-height: 1500px;
+    padding-right: 10px;
+}
+
+/* Секции с людьми */
+.people-section {
+    width: 100%;
+}
+
+.people-section h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: rgba(13, 255, 0, 1);
+    padding-bottom: 15px;
+    border-bottom: 2px solid rgba(13, 255, 0, 0.3);
+}
+
+/* Списки людей */
+.people-section ol {
+    list-style-type: none;
+    counter-reset: people-counter;
+    margin: 0;
+    padding: 0;
+}
+
+.people-section li {
+    position: relative;
+    margin-bottom: 30px;
+    padding-left: 60px;
+    font-size: 36px;
+    line-height: 48px;
+    min-height: 48px;
+    display: flex;
+    align-items: center;
+}
+
+.people-section li:before {
+    counter-increment: people-counter;
+    content: counter(people-counter) ". ";
+    position: absolute;
+    left: 0;
+    width: 50px;
+    text-align: right;
+    color: rgba(13, 255, 0, 1);
+    font-size: 36px;
+    font-weight: 400;
+}
+
+
+/* Исправление для активной ссылки в меню */
+.people-nav .nav-item.active {
+    background-color: rgba(13, 255, 0, 0.3);
+    padding-left: 10px;
+}
+
+/* Адаптация для отображения */
+@media (max-height: 1911px) {
+    .people-content {
+        height: auto;
+        min-height: 1400px;
+        max-height: 1400px;
+    }
+    
+    .people-section li {
+        font-size: 32px;
+        line-height: 42px;
+        margin-bottom: 20px;
+    }
+    
+    .people-section li:before {
+        font-size: 32px;
+    }
+    
+    .people-section h2 {
+        font-size: 32px;
+        margin-bottom: 30px;
+    }
+}
+
+/* Запрет выделения текста для пиксельного эффекта */
+.people-title, .people-content, .people-section, .people-section li {
+    user-select: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+} 
+/* Стили для третьей страницы (Наши проекты) */
+
+/* Навигация для страницы проектов */
+.projects-nav {
+    position: absolute;
+    width: 808px;
+    height: 120px;
+    left: 30px;
+    top: 29px;
+    right: 441px;
+    bottom: 1762px;
+    color: rgba(76, 255, 0, 1);
+    font-family: 'Press Start 2P', cursive;
+    font-style: normal;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: 0px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Текстовый блок с описанием проектов */
+.projects-text {
+    position: absolute;
+    width: 502px;
+    height: 1899px;
+    left: 12px;
+    top: 200px; /* 29px + 50px */
+    right: 766px;
+    bottom: -67px;
+    color: rgba(68, 255, 0, 1);
+    font-family: 'Inter', sans-serif;
+    font-style: normal;
+    font-size: 36px;
+    font-weight: 400;
+    line-height: 44px;
+    letter-spacing: 0px;
+    text-align: left;
+   
+}
+
+.projects-text ol {
+    list-style-type: none;
+    counter-reset: project-counter;
+    margin: 0;
+    padding: 0;
+}
+
+.projects-text li {
+    position: relative;
+    margin-bottom: 60px;
+    padding-left: 70px;
+    padding-right: 10px;
+    min-height: 100px;
+}
+
+.projects-text li:before {
+    counter-increment: project-counter;
+    content: counter(project-counter) ". ";
+    position: absolute;
+    left: 0;
+    width: 60px;
+    text-align: right;
+    color: rgba(68, 255, 0, 1);
+    font-size: 36px;
+    font-weight: 400;
+}
+
+.projects-text strong {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 36px;
+    display: block;
+    margin-bottom: 15px;
+    color: rgba(68, 255, 0, 1);
+}
+
+/* Блок с картинками проектов */
+.projects-images {
+    position: absolute;
+    left: 510px;
+    right: 25px;
+    top: 96px; /* 29px + 67px */
+    bottom: 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+/* Контейнер для картинки */
+.project-image {
+    margin-bottom: 0;
+}
+
+/* Обертка картинки с черной обводкой 7px */
+.image-wrapper {
+    border: 7px solid #000000;
+    display: inline-block;
+    background-color: rgba(68, 255, 0, 0.1);
+    margin: 0;
+    padding: 0;
+}
+
+/* Заглушка для картинки */
+.image-placeholder {
+    background-color: #000000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(68, 255, 0, 1);
+    font-family: 'Inter', sans-serif;
+    font-size: 24px;
+    border: 1px solid rgba(68, 255, 0, 0.5);
+}
+
+
+
+/* Адаптация для отображения */
+@media (max-height: 1911px) {
+    .projects-text {
+        height: 1600px;
+    }
+    
+    .projects-text li {
+        font-size: 30px;
+        line-height: 38px;
+        margin-bottom: 40px;
+    }
+    
+    .projects-text li:before {
+        font-size: 30px;
+    }
+    
+    .projects-text strong {
+        font-size: 30px;
+    }
+}
+
+/* Фикс для последней картинки */
+.project-image:last-child {
+    margin-bottom: 0;
+}
+my-image {
+    width: 737px;
+    height: 361px;
+    object-fit: contain;
+    border: 1px solid #00ff08;
+}
+
